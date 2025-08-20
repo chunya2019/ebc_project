@@ -1,0 +1,3 @@
+# config.py
+
+MODEL_NAME = "HuggingFaceTB/SmolLM2-135M-Instruct"

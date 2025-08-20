@@ -1,0 +1,13 @@
+{
+  "equipment_id": "1234567890",
+  "energy_type": "electricity",
+  "consumption": 1234567890.0,
+  "unit": "kWh",
+  "state": "standby",
+  "measurement_period": {
+    "start_time": "2022-01-01 12:00:00+00:00",
+    "end_time": "2022-01-01 12:00:00+00:00"
+  },
+  "timestamp": "2022-01-01 12:00:00+00:00",
+  "state_transitions": []
+}
